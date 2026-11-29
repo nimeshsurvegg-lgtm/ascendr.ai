@@ -91,31 +91,6 @@ Every feature in Ascendr is engineered to solve a specific student problem and d
 
 ## 🎨 Visual Design Identity
 
-Ascendr synthesizes two distinct design worlds into an original, coherent visual identity:
-
-```
-  ┌──────────────────────────────────┐        ┌──────────────────────────────────┐
-  │             BOOT.DEV             │        │            CODÉDEX.IO            │
-  │ • Classical Serif Display Titles │        │ • 16-Bit Retro Pixel Adventures  │
-  │ • Ornate Golden Guild Crest      │        │ • CRT Computer Mascot (Astra)    │
-  │ • Ambient Gold Underglow         │   +    │ • Chunky 3D Arcade Buttons       │
-  │ • Deep Obsidian Stone Background │        │ • Retro Pixel Font Badges        │
-  │ • No-Nonsense Engineering Rigor  │        │ • Black Starfield Header Bar     │
-  └─────────────────┬────────────────┘        └─────────────────┬────────────────┘
-                    │                                           │
-                    └─────────────────────┬─────────────────────┘
-                                          │
-                                          ▼
-  ╔═════════════════════════════════════════════════════════════════════════════╗
-  ║                              ASCENDR CAREER OS                              ║
-  ║  • Arcane Shield Crest: Hand-crafted gold filigree with sapphire crystal.   ║
-  ║  • High-Contrast Typography: Cinzel display serif + Pixelify Sans badges.   ║
-  ║  • Tactile 3D Buttons: Responsive click-down physics and ambient halo.      ║
-  ║  • CRT Mascot Astra: Expressive visor faces, scanlines, blossom antenna.    ║
-  ║  • Balanced Bento Grid: 2-3-3-2 symmetrical layout with class color-coding. ║
-  ╚═════════════════════════════════════════════════════════════════════════════╝
-```
-
 ### Key Design Tokens
 - **Typography**: `Cinzel` (authoritative display headers), `Plus Jakarta Sans` (clean body readability), `JetBrains Mono` (terminal telemetry), and `Pixelify Sans` (retro gaming badges).
 - **Surface Palette**: Deep Space Obsidian (`#060911`), Celestial Void (`#090d16`), Cyber Cyan (`#06b6d4`), Astral Amber (`#f59e0b`), and Emerald Seal (`#10b981`).
