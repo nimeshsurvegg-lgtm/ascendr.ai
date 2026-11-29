@@ -1,22 +1,31 @@
 # 🌌 ASCENDR.AI — Autonomous Student Career Operating System
+> **From College Classroom to High-Bar Industry Engineering: Discover. Build. Verify. Ascend.**
 
-From College Classroom to High-Bar Industry Engineering: Discover. Build. Verify. Ascend.
+---
+
+### 🚀 Live Demo
+[https://ascendr-ai.onrender.com/](https://ascendr-ai.onrender.com/)
+
+### 🎬 Project Demo
+[https://drive.google.com/file/d/1ZAfp9qWsiPa-zjgPq0JjP1PQ01R03rfb/view?usp=drive_link](https://drive.google.com/file/d/1ZAfp9qWsiPa-zjgPq0JjP1PQ01R03rfb/view?usp=drive_link)
 
 <p align="center">
   <a href="https://ascendr-ai.onrender.com/">
     <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-Launch_Ascendr.ai-10b981?style=for-the-badge" alt="Live Demo"/>
   </a>
+  <a href="https://drive.google.com/file/d/1ZAfp9qWsiPa-zjgPq0JjP1PQ01R03rfb/view?usp=drive_link">
+    <img src="https://img.shields.io/badge/🎬_VIDEO_DEMO-Watch_Walkthrough-f59e0b?style=for-the-badge" alt="Project Demo"/>
+  </a>
 </p>
 
 <p align="center">
-  <strong>🌐 Live Website:</strong>
-  <a href="https://ascendr-ai.onrender.com/">https://ascendr-ai.onrender.com/</a>
+  <strong>🌐 Live Deployment:</strong> <a href="https://ascendr-ai.onrender.com/">https://ascendr-ai.onrender.com/</a>
+  &nbsp;|&nbsp;
+  <strong>🎬 Video Walkthrough:</strong> <a href="https://drive.google.com/file/d/1ZAfp9qWsiPa-zjgPq0JjP1PQ01R03rfb/view?usp=drive_link">Google Drive Demo</a>
+  &nbsp;|&nbsp;
+  <strong>📦 GitHub Repository:</strong> <a href="https://github.com/nimeshsurvegg-lgtm/ascendr.ai">ascendr.ai</a>
 </p>
 
-<p align="center">
-  <strong>📦 GitHub Repository:</strong>
-  <a href="https://github.com/nimeshsurvegg-lgtm/ascendr.ai">ascendr.ai</a>
-</p>
 ---
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-amber.svg)](LICENSE)
@@ -26,41 +35,103 @@ From College Classroom to High-Bar Industry Engineering: Discover. Build. Verify
 [![Tailwind CSS v4](https://img.shields.io/badge/TailwindCSS-v4-38bdf8.svg?logo=tailwindcss)](https://tailwindcss.com/)
 [![Google Gemini API](https://img.shields.io/badge/Google%20Gemini-2.0%20Flash-4285f4.svg?logo=google)](https://aistudio.google.com/)
 [![Tavily Web Research](https://img.shields.io/badge/Tavily-Live%20Citations-10b981.svg)](https://tavily.com/)
-[![Budget](https://img.shields.io/badge/API%20Budget-%E2%82%B90%20(Zero%20Cost)-emerald.svg)](#-zero-budget-ai-implementation)
+[![Render](https://img.shields.io/badge/Deployment-Render-46e3b7.svg?logo=render)](https://ascendr-ai.onrender.com/)
+[![Budget](https://img.shields.io/badge/API%20Budget-%E2%82%B90%20(Zero%20Cost)-emerald.svg)](#-the-real-ai-career-intelligence-agent)
 
 ---
 
 ## 📖 Table of Contents
-1. [What is Ascendr AI?](#-what-is-ascendr-ai)
-2. [System Architecture & Tech Stack](#-system-architecture--tech-stack)
-3. [Project Directory Structure](#-project-directory-structure)
-4. [End-to-End Student Workflow (The Ascendr Odyssey)](#-end-to-end-student-workflow)
-5. [Core Platform Modules](#-core-platform-modules)
-6. [The Real AI Career Intelligence Agent (₹0 Budget)](#-the-real-ai-career-intelligence-agent)
-7. [Getting Started & Installation](#-getting-started--installation)
-8. [API Reference](#-api-reference)
-9. [Automated Verification & Testing](#-automated-verification--testing)
-10. [Trust, Privacy & Student Principles](#-trust-privacy--student-principles)
+1. [🚀 Live Demo & Project Video](#-live-demo)
+2. [💡 What is Ascendr AI? (Project Overview & Problem Solved)](#-what-is-ascendr-ai)
+3. [✨ Key Features](#-key-features)
+4. [🎨 Visual Design Identity](#-visual-design-identity)
+5. [🏗️ System Architecture & Tech Stack](#-system-architecture--tech-stack)
+6. [📁 Project Directory Structure](#-project-directory-structure)
+7. [🚀 End-to-End Student Workflow (The Ascendr Odyssey)](#-end-to-end-student-workflow)
+8. [🌟 Core Platform Modules](#-core-platform-modules)
+9. [🤖 AI Tools Used & Their Contribution](#-ai-tools-used--their-contribution)
+10. [🧠 The Real AI Career Intelligence Agent (₹0 Budget)](#-the-real-ai-career-intelligence-agent)
+11. [⚙️ Getting Started & Installation](#-getting-started--installation)
+12. [📡 API Reference](#-api-reference)
+13. [🧪 Automated Verification & Testing](#-automated-verification--testing)
+14. [🛡️ Trust, Privacy & Student Principles](#-trust-privacy--student-principles)
 
 ---
 
 ## 💡 What is Ascendr AI?
 
-Most college students—especially those studying in Tier-2, Tier-3, or regional colleges—face a painful reality: **college degrees teach outdated theory, while modern technology companies demand production-grade proof of work.**
+### The Core Problem Faced by Engineering Students
+Engineering students—especially those studying in Tier-2, Tier-3, and regional colleges—face systemic barriers when transitioning from campus to industry:
 
-Traditional ed-tech platforms make this problem worse by selling passive video courses and printing certificates that hiring managers ignore.
+1. **The Career-Readiness Gap**: College syllabi focus heavily on textbook theory and obsolete exam patterns, whereas modern software and systems companies evaluate candidates on high-throughput microservices, production debugging, distributed concurrency, and real-world system architecture.
+2. **Career Direction Paralysis**: Students struggle to identify career paths suited to their strengths, leading them to blindly follow herd trends without understanding day-to-day role realities or authentic market compensation.
+3. **Absence of Structured, Personalized Pacing**: Generic online roadmaps ignore a student's semester exams, weekly hours budget, and specific branch background.
+4. **Tutorial Hell & Lack of Verified Proof of Work**: Traditional ed-tech platforms sell passive video courses and certificate downloads that tech recruiters routinely discard. Students lack authentic, un-clonable project evidence.
+5. **Resume & Interview Vulnerabilities**: Student resumes fail automated Applicant Tracking Systems (ATS) due to poor formatting, lack of quantified impact metrics, and lack of interview communication coaching.
+6. **Ghost Jobs & Malicious Placement Scams**: Deceptive training institutes and fraudulent job listings prey on anxious students by demanding upfront security deposits, registration charges, or restrictive training bonds.
 
-**Ascendr AI** is an autonomous, gamified career operating system built directly for students. It replaces passive video watching with:
-- **Conversational 1-on-1 AI Diagnostic**: An interactive interview with **Astra** (your AI Career Guide) that analyzes your branch, skills, and goals before building a custom curriculum.
-- **Hands-On V8 Sandboxed Lab**: Code data structures and algorithms in an in-browser sandbox with strict time and memory complexity limits.
-- **Core Computer Science Simulators**: Interactive visual models of Operating System CPU scheduling, Database B-Tree index searches, and TCP 3-way handshakes.
-- **Project Studio with AI Oral Viva Defense**: Build real capstones and defend your architectural decisions in an AI viva to prove you actually wrote your code.
-- **Cryptographic Skill Passport**: Verified badge stamps with cryptographic hashes that recruiters and mentors can audit independently.
-- **Real AI Career Research Agent**: A hybrid of ChatGPT reasoning and Perplexity live web search powered by the Google Gemini API and Tavily API on a **₹0 budget**.
-- **ScamShield™ Fraud Guard**: An AI security tool that audits offer letters and internship postings to protect students from upfront fee scams.
+### The Solution: ASCENDR.AI
+**ASCENDR.AI** is an autonomous, gamified student career operating system that functions independently of college placement cells. It bridges the college-to-industry gap through an integrated, proof-of-work ecosystem:
+- **Conversational 1-on-1 AI Diagnostic**: An interactive interview with **Astra** (your AI Career Guide) that understands your branch, skills, and goals before generating a customized career blueprint.
+- **Hands-On V8 Sandboxed Lab**: Code data structures and algorithms in an in-browser sandbox with strict runtime and memory complexity gates.
+- **Core Computer Science Simulators**: Interactive visual models of Operating System CPU scheduling, Database B-Tree index lookups, and TCP 3-way handshakes.
+- **Project Studio with AI Oral Viva Defense**: Build real capstones and defend your architectural decisions in an AI oral viva voce to prove genuine authorship.
+- **Cryptographic Skill Passport**: Verified badge stamps with tamper-evident cryptographic hashes that recruiters and mentors can audit independently.
+- **Real AI Career Research Agent**: A hybrid of ChatGPT conversational reasoning and Perplexity live web search powered by the Google Gemini API and Tavily API on a **₹0 budget**.
+- **ScamShield™ Fraud Guard**: An AI security tool that audits offer letters and job postings to protect students from upfront fee traps.
 
 ---
 
+## ✨ Key Features
+
+Every feature in Ascendr is engineered to solve a specific student problem and deliver measurable practical value:
+
+| Feature | Description | Practical Student Value |
+| :--- | :--- | :--- |
+| **Conversational AI Career Discovery with Astra** | An interactive 1-on-1 diagnostic where Astra asks sequential questions regarding semester, branch, coding strengths, and ambitions. | Replaces generic surveys; provides students with clarity on their engineering trajectory without guesswork. |
+| **Personalized Career Blueprints** | An exhaustive 15-point career blueprint detailing match suitability, salary expectations, day-in-the-life realities, and critical skill gaps. | Gives students transparent industry reality checks and actionable benchmarks before committing to a path. |
+| **Dynamic Learning Roadmaps** | Semester-aware prerequisite curriculum chains with adjustable pacing controls (30 mins to 2+ hours daily). | Balances college exams with industry preparation so students make consistent progress without burnout. |
+| **Career Exploration & Skill-Gap Analysis** | Comprehensive matrix prioritizing Critical, High, and Medium skill gaps with estimated hours required to bridge each gap. | Focuses student energy on high-leverage skills demanded by hiring managers rather than minor syntax. |
+| **Coding Lab & V8 Sandbox Arena** | In-browser JavaScript/V8 algorithm test runner evaluating visible test cases, hidden edge cases, and runtime complexity budgets. | Prepares students for strict technical screening rounds at top engineering firms without needing local setups. |
+| **Interactive Core CS Simulators** | Visual models for OS CPU Scheduling (Round-Robin/FCFS/SJF), Database B-Tree index lookups vs full scans, and TCP 3-Way Handshakes. | Transforms abstract textbook theory into tangible, visual systems understanding that sticks during interviews. |
+| **Project Studio & AI Oral Viva Voce** | Production capstone workspace requiring students to defend architectural decisions, edge cases, and trade-offs in an oral AI defense. | Eliminates "tutorial clone" suspicion by verifying that the student genuinely designed and understood their code. |
+| **Verified Skill Passport** | Cryptographically stamped credential vault (`ASCENDR-PASSPORT-...`) distinguishing claimed knowledge from verified evidence. | Provides tamper-evident proof of work that supersedes college tier reputation during recruiter screening. |
+| **AI Resume Builder & ATS Scanner** | Single-page ATS resume creator with action-verb suggestions, quantifiable impact metric helpers, and live keyword match scoring. | Ensures student resumes pass initial automated corporate applicant tracking systems and reach human hiring managers. |
+| **STAR Interview Coach** | Multi-turn behavioral and technical simulator coaching structured STAR format answers with instant feedback. | Builds verbal communication confidence, structure, and clarity for high-pressure technical interviews. |
+| **AI Career Research Agent** | Multi-turn research studio combining Gemini 2.0 reasoning with Tavily live web retrieval and clickable source citations. | Provides reliable, real-time answers to company hiring standards, tech trends, and interview expectations with verifiable links. |
+| **Opportunity Radar** | Curated internships, fresher roles, open-source bounties, and hackathons with zero ghost jobs or expired listings. | Saves hundreds of hours wasted on predatory job boards by surfacing verified openings with match scores. |
+| **Application Tracker Kanban** | Drag-and-drop pipeline tracker (Interested, Applied, Interviewing, Offered) with follow-up reminders. | Keeps student job hunts organized and accountable across multiple applications. |
+| **ScamShield™ Fraud Guard** | AI threat auditor analyzing offer letters and job postings for upfront fee traps, security deposits, and deceptive clawbacks. | Protects vulnerable freshers from paying fraudulent recruitment agencies or signing predatory training bonds. |
+| **Gamified Progression & Quests** | Retro RPG progression path (World 1: The Odyssey Map), XP points, daily streaks, level upgrades, and collectible loot badges. | Keeps students motivated and engaged through visual progression and milestone celebrations. |
+
+---
+
+## 🎨 Visual Design Identity
+
+Ascendr synthesizes two distinct design worlds into an original, coherent visual identity:
+
+```
+  ┌──────────────────────────────────┐        ┌──────────────────────────────────┐
+  │             BOOT.DEV             │        │            CODÉDEX.IO            │
+  │ • Classical Serif Display Titles │        │ • 16-Bit Retro Pixel Adventures  │
+  │ • Ornate Golden Guild Crest      │        │ • CRT Computer Mascot (Astra)    │
+  │ • Ambient Gold Underglow         │   +    │ • Chunky 3D Arcade Buttons       │
+  │ • Deep Obsidian Stone Background │        │ • Retro Pixel Font Badges        │
+  │ • No-Nonsense Engineering Rigor  │        │ • Black Starfield Header Bar     │
+  └─────────────────┬────────────────┘        └─────────────────┬────────────────┘
+                    │                                           │
+                    └─────────────────────┬─────────────────────┘
+                                          │
+                                          ▼
+  ╔═════════════════════════════════════════════════════════════════════════════╗
+  ║                              ASCENDR CAREER OS                              ║
+  ║  • Arcane Shield Crest: Hand-crafted gold filigree with sapphire crystal.   ║
+  ║  • High-Contrast Typography: Cinzel display serif + Pixelify Sans badges.   ║
+  ║  • Tactile 3D Buttons: Responsive click-down physics and ambient halo.      ║
+  ║  • CRT Mascot Astra: Expressive visor faces, scanlines, blossom antenna.    ║
+  ║  • Balanced Bento Grid: 2-3-3-2 symmetrical layout with class color-coding. ║
+  ╚═════════════════════════════════════════════════════════════════════════════╝
+```
 
 ### Key Design Tokens
 - **Typography**: `Cinzel` (authoritative display headers), `Plus Jakarta Sans` (clean body readability), `JetBrains Mono` (terminal telemetry), and `Pixelify Sans` (retro gaming badges).
@@ -71,7 +142,7 @@ Traditional ed-tech platforms make this problem worse by selling passive video c
 
 ## 🏗️ System Architecture & Tech Stack
 
-Ascendr is built with a fast, modern TypeScript stack designed to run locally with zero latency, zero third-party database dependencies, and a ₹0 cloud cost.
+Ascendr is built with a fast, modern TypeScript stack designed to run locally or deployed on the cloud with zero latency, zero third-party database dependencies, and a ₹0 cloud cost.
 
 ```mermaid
 flowchart TD
@@ -109,13 +180,23 @@ flowchart TD
     ApiClient <==>|HTTP / JSON| Router
 ```
 
-### Technology Breakdown
-- **Frontend Framework**: React 19 with TypeScript, powered by Vite 8 for sub-second hot module reloading.
-- **Styling**: Tailwind CSS v4 with custom keyframe animations (`animate-float`, `animate-pulse-glow`, `animate-terminal-blink`).
-- **Icons & Polish**: Lucide React icons, Canvas Confetti for gamified milestone celebrations.
-- **Backend Server**: Express 5 on Node.js using `tsx` for direct TypeScript execution.
-- **Data Persistence**: Atomic, thread-safe JSON disk database (`server/data/database.json`) storing profiles, roadmaps, code submissions, viva records, scam audits, and chat sessions with zero data loss.
-- **Zero-Budget AI Integration**: Google Gemini API for multi-turn reasoning and Tavily API for live web search, supported by an offline intelligence engine when API keys are not configured.
+### Verified Technology Stack
+
+| Layer | Technology | Purpose in Ascendr |
+| :--- | :--- | :--- |
+| **Frontend Framework** | **React 19** (`react`, `react-dom`) | Modern reactive user interface with component-driven architecture. |
+| **Build Tool** | **Vite 8** (`vite`, `@vitejs/plugin-react`) | Lightning-fast development server with instant HMR and optimized production bundling. |
+| **Language** | **TypeScript** (`typescript`) | Strict type safety across client interfaces, data models, and server handlers. |
+| **Styling** | **Tailwind CSS v4** (`tailwindcss`, `@tailwindcss/vite`) | Utility-first styling with custom keyframe animations (`animate-float`, `animate-pulse-glow`). |
+| **UI Utilities** | **CLSX** & **Tailwind Merge** (`clsx`, `tailwind-merge`) | Safe, conditional class name concatenation. |
+| **Icons & Polish** | **Lucide React** (`lucide-react`) & **Canvas Confetti** | Crisp SVG iconography and gamified milestone particle celebrations. |
+| **Backend Runtime** | **Node.js** with **Express 5** (`express`) | Lightweight REST API server serving endpoints and static production assets. |
+| **Execution Engine** | **TSX** (`tsx`) | Native TypeScript execution for the backend server and test runner without manual build steps. |
+| **Middleware** | **CORS** (`cors`) & **Dotenv** (`dotenv`) | Cross-origin resource sharing and secure environment variable injection. |
+| **AI Intelligence** | **Google Gemini API** (`gemini-2.0-flash` / `1.5-flash`) | Natural language understanding, multi-turn reasoning, and personalized roadmap generation. |
+| **Web Research** | **Tavily API** | Live source retrieval, company research, and verifiable web citations. |
+| **Persistence** | **Atomic JSON File Storage** (`server/data/database.json`) | Thread-safe, disk-persisted database storing profiles, turns, and entities with zero loss. |
+| **Deployment** | **Render** & **Git / GitHub** | Continuous deployment of the unified web service at `https://ascendr-ai.onrender.com/`. |
 
 ---
 
@@ -274,7 +355,72 @@ Employers reject generic tutorial clones. Ascendr requires authentic project evi
 
 ---
 
-## 🤖 The Real AI Career Intelligence Agent
+## 🤖 AI Tools Used & Their Contribution
+
+To provide transparency on how AI was leveraged across both the development lifecycle and the platform's runtime capabilities, tools are categorized into **development-time tools** versus **runtime API services**:
+
+### A. AI-Assisted Development
+
+* **Google Antigravity**:
+  - Served as the AI-assisted developer environment and agentic orchestration framework during project creation.
+  - Assisted in designing full-stack application architecture, structuring the 24 student entities, generating modular React components, and implementing REST endpoints.
+  - Accelerated debugging, test suite authoring, and iterative UI refinements (such as synthesizing the Boot.dev and Codédex design languages).
+  - *Note: Google Antigravity is a development tool used by the engineering team; it is not an end-user runtime dependency.*
+
+### B. AI Services Integrated into ASCENDR.AI
+
+* **Google Gemini API** (`gemini-2.0-flash` / `gemini-1.5-flash`):
+  - **Conversational Career Discovery**: Drives the 1-on-1 interactive interview with Astra, analyzing student answers sequentially to generate 15-point personalized career blueprints.
+  - **Context-Aware Socratic Tutoring**: Powers the anti-dependency tutor (`server/aiService.ts`), offering hints and conceptual mental models before disclosing full solutions.
+  - **AI Oral Viva Voce Evaluation**: Generates probing architectural questions based on capstone project milestones and evaluates student defense transcripts for genuine authorship.
+  - **ScamShield™ Threat Analysis**: Evaluates submitted offer letters, employment contracts, and recruiter messages against a known corpus of placement scams and fee traps.
+  - **Career Research Reasoning**: Formulates strategic, structured analysis inside the AI Career Research Agent (`server/agentService.ts`).
+
+* **Tavily API**:
+  - **Live Web Research**: Powers live, external information retrieval for the AI Career Research Agent.
+  - **Real-Time Market Data**: Retrieves current company hiring standards, engineering role descriptions, and verified fresher opportunities without relying on outdated model cutoff training.
+  - **Source Attribution & Citations**: Returns verifiable destination URLs, article titles, and publication dates that are rendered directly as clickable citation badges (`OFFICIAL`, `VERIFIED`, `HIGH`).
+
+### C. How Integrated AI Services Work Together
+
+The platform integrates these services through a coordinated pipeline:
+
+```
+  ┌─────────────────────────────────────────────────────────────────────────────┐
+  │                   ASCENDR RUNTIME INTELLIGENCE PIPELINE                     │
+  └──────────────────────────────────────┬──────────────────────────────────────┘
+                                         │
+             1. Student submits query or triggers an assessment
+                                         ▼
+                 2. System injects contextual student profile
+                    (Degree, branch, semester, target career)
+                                         │
+                 ┌───────────────────────┴───────────────────────┐
+                 │                                               │
+    [Internal Knowledge / Reasoning]                [Live Web Research Needed]
+                 │                                               │
+        Gemini API generates                            Tavily API retrieves
+      structured career guidance                        live sources & openings
+                 │                                               │
+                 └───────────────────────┬───────────────────────┘
+                                         │
+                 3. System synthesizes research context with
+                    actionable platform proposals
+                                         ▼
+                 4. Formatted response returned to student with
+                    clickable citations & 1-click execution cards
+```
+
+1. **Context Injection**: When a student makes a request, the server extracts their academic profile (branch, current semester, target career, and active roadmap tasks) to avoid generic answers.
+2. **Dynamic Delegation**:
+   - Internal workflows (e.g., Socratic hints, syllabus generation, and viva evaluations) execute through **Gemini API** reasoning prompts or local heuristic engines.
+   - When live market research is required (e.g., checking Google SWE hiring benchmarks or fresher internship trends), the system first queries the **Tavily API**.
+3. **Structured Synthesis**: The combined web results and student context are fed to Gemini to produce structured Markdown analysis accompanied by 1-click action proposals (e.g., `[ACTION:ADD_ROADMAP_TASKS]`).
+4. **Reliable Offline Fallback**: If `.env` API keys are omitted or the user has zero budget, the built-in local heuristic engine in `server/agentService.ts` handles the request gracefully.
+
+---
+
+## 🧠 The Real AI Career Intelligence Agent
 
 The platform includes a real-time **AI Career Research Agent** located in the **Ask AI Mentor** tab. It combines ChatGPT-style conversational reasoning with Perplexity-style live web citations on a **₹0 API budget**.
 
@@ -325,58 +471,73 @@ The agent is engineered to run at **₹0 cost**:
 ### 1. Prerequisites
 - **Node.js**: Version 18.0.0 or higher (tested on Node v26)
 - **Package Manager**: `npm` (v9 or higher)
+- **Operating System**: Windows, macOS, or Linux
 
-### 2. Quick Setup
+### 2. Repository Setup & Dependencies
 
 ```bash
-# 1. Clone or navigate to the repository
-cd C:\Users\Nimesh\.gemini\antigravity\scratch\ascendr-career-os
+# 1. Clone the repository
+git clone https://github.com/nimeshsurvegg-lgtm/ascendr.ai.git
 
-# 2. Install dependencies
+# 2. Navigate to the project directory
+cd ascendr.ai
+
+# 3. Install required npm packages
 npm install
+```
 
-# 3. Configure free API keys (Optional - platform works offline without keys)
+### 3. Environment Variable Configuration
+The application runs completely out of the box with built-in heuristic intelligence. To connect official free AI keys, copy the example environment file:
+
+```bash
+# Windows PowerShell
+Copy-Item .env.example .env
+
+# macOS / Linux
 cp .env.example .env
 ```
 
-### 3. Configuring Free API Keys (Optional)
-Open `.env` in any text editor:
+Open `.env` in any code or text editor:
 
 ```bash
 # .env
 
+# Server Port (Default: 3001)
+PORT=3001
+
 # Google Gemini API Key (Get free from: https://aistudio.google.com/)
 GEMINI_API_KEY=your_free_gemini_api_key_here
 
-# Tavily Web Research API Key (Get free from: https://app.tavily.com/)
+# Tavily Web Research API Key (1,000 free requests/mo from: https://app.tavily.com/)
 TAVILY_API_KEY=your_free_tavily_api_key_here
-
-# Server Port
-PORT=3001
 ```
+> *Note: Never commit your `.env` file to version control. The repository's `.gitignore` automatically excludes it.*
 
 ### 4. Running the Application
 
-#### Option A: Unified Full-Stack Mode (Recommended)
-This compiles the React frontend and serves both the API and client from `http://localhost:3001`:
+#### Option A: Unified Full-Stack Production Mode (Recommended)
+Compiles the React client and serves both API endpoints and the frontend from a single Express instance:
 
 ```bash
+# 1. Build the production client
 npm run build
+
+# 2. Launch the full-stack server
 npm run server
 ```
-Open **`http://localhost:3001`** in your browser.
+Open your browser and visit: **`http://localhost:3001`**
 
-#### Option B: Development Mode (with Instant Hot Reloading)
-Run the backend server and Vite frontend dev server side by side:
+#### Option B: Development Mode (with Vite Hot Module Replacement)
+Runs the Express backend and the Vite dev server concurrently for rapid development:
 
 ```bash
 # Terminal 1: Backend Server (Port 3001)
 npm run server
 
-# Terminal 2: Vite Dev Server (Port 5173)
+# Terminal 2: Frontend Vite Server (Port 5173)
 npm run dev
 ```
-Open **`http://localhost:5173`** in your browser.
+Open your browser and visit: **`http://localhost:5173`** (Vite automatically proxies API requests to port 3001).
 
 ---
 
