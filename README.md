@@ -1,6 +1,22 @@
 # 🌌 ASCENDR.AI — Autonomous Student Career Operating System
-> **From College Classroom to High-Bar Industry Engineering: Discover. Build. Verify. Ascend.**
 
+From College Classroom to High-Bar Industry Engineering: Discover. Build. Verify. Ascend.
+
+<p align="center">
+  <a href="https://ascendr-ai.onrender.com/">
+    <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-Launch_Ascendr.ai-10b981?style=for-the-badge" alt="Live Demo"/>
+  </a>
+</p>
+
+<p align="center">
+  <strong>🌐 Live Website:</strong>
+  <a href="https://ascendr-ai.onrender.com/">https://ascendr-ai.onrender.com/</a>
+</p>
+
+<p align="center">
+  <strong>📦 GitHub Repository:</strong>
+  <a href="https://github.com/nimeshsurvegg-lgtm/ascendr.ai">ascendr.ai</a>
+</p>
 ---
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-amber.svg)](LICENSE)
