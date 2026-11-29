@@ -46,32 +46,6 @@ Traditional ed-tech platforms make this problem worse by selling passive video c
 
 ---
 
-## 🎨 Visual Design Identity
-
-Ascendr synthesizes two distinct design worlds into an entirely original visual identity:
-
-```
-  ┌──────────────────────────────────┐        ┌──────────────────────────────────┐
-  │             BOOT.DEV             │        │            CODÉDEX.IO            │
-  │ • Classical Serif Display Titles │        │ • 16-Bit Retro Pixel Adventures  │
-  │ • Ornate Golden Guild Crest      │        │ • CRT Computer Mascot (Astra)    │
-  │ • Ambient Gold Underglow         │   +    │ • Chunky 3D Arcade Buttons       │
-  │ • Deep Obsidian Stone Background │        │ • Retro Pixel Font Badges        │
-  │ • No-Nonsense Engineering Rigor  │        │ • Black Starfield Header Bar     │
-  └─────────────────┬────────────────┘        └─────────────────┬────────────────┘
-                    │                                           │
-                    └─────────────────────┬─────────────────────┘
-                                          │
-                                          ▼
-  ╔═════════════════════════════════════════════════════════════════════════════╗
-  ║                              ASCENDR CAREER OS                              ║
-  ║  • Arcane Shield Crest: Hand-crafted gold filigree with sapphire crystal.   ║
-  ║  • High-Contrast Typography: Cinzel display serif + Pixelify Sans badges.   ║
-  ║  • Tactile 3D Buttons: Responsive click-down physics and ambient halo.      ║
-  ║  • CRT Mascot Astra: Expressive visor faces, scanlines, blossom antenna.    ║
-  ║  • Balanced Bento Grid: 2-3-3-2 symmetrical layout with class color-coding. ║
-  ╚═════════════════════════════════════════════════════════════════════════════╝
-```
 
 ### Key Design Tokens
 - **Typography**: `Cinzel` (authoritative display headers), `Plus Jakarta Sans` (clean body readability), `JetBrains Mono` (terminal telemetry), and `Pixelify Sans` (retro gaming badges).
