@@ -16,16 +16,15 @@
 
 ## 📖 Table of Contents
 1. [What is Ascendr AI?](#-what-is-ascendr-ai)
-2. [Visual Design Identity: Boot.dev + Codédex Fusion](#-visual-design-identity)
-3. [System Architecture & Tech Stack](#-system-architecture--tech-stack)
-4. [Project Directory Structure](#-project-directory-structure)
-5. [End-to-End Student Workflow (The Ascendr Odyssey)](#-end-to-end-student-workflow)
-6. [Core Platform Modules](#-core-platform-modules)
-7. [The Real AI Career Intelligence Agent (₹0 Budget)](#-the-real-ai-career-intelligence-agent)
-8. [Getting Started & Installation](#-getting-started--installation)
-9. [API Reference](#-api-reference)
-10. [Automated Verification & Testing](#-automated-verification--testing)
-11. [Trust, Privacy & Student Principles](#-trust-privacy--student-principles)
+2. [System Architecture & Tech Stack](#-system-architecture--tech-stack)
+3. [Project Directory Structure](#-project-directory-structure)
+4. [End-to-End Student Workflow (The Ascendr Odyssey)](#-end-to-end-student-workflow)
+5. [Core Platform Modules](#-core-platform-modules)
+6. [The Real AI Career Intelligence Agent (₹0 Budget)](#-the-real-ai-career-intelligence-agent)
+7. [Getting Started & Installation](#-getting-started--installation)
+8. [API Reference](#-api-reference)
+9. [Automated Verification & Testing](#-automated-verification--testing)
+10. [Trust, Privacy & Student Principles](#-trust-privacy--student-principles)
 
 ---
 
