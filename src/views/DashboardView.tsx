@@ -66,6 +66,16 @@ export const DashboardView: React.FC = () => {
       {/* 1. CINEMATIC MISSION CONTROL HERO BANNER                                   */}
       {/* ========================================================================= */}
       <div className="ascendr-card p-6 sm:p-10 relative overflow-hidden bg-gradient-to-br from-[#0c1322] via-[#090d18] to-[#141b2e] border-cyan-500/30 shadow-2xl">
+        {/* 16-Bit Pixel Tech Campus Backdrop */}
+        <div
+          className="absolute inset-0 bg-cover bg-center pointer-events-none opacity-25"
+          style={{
+            backgroundImage: "url('/tech_campus_pixel.jpg')",
+            imageRendering: 'pixelated'
+          }}
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#0c1322] via-[#090d18]/90 to-[#141b2e]/95 pointer-events-none" />
+
         {/* Subtle Ambient Cosmic Glows */}
         <div className="absolute top-0 right-0 w-96 h-96 bg-cyan-500/10 rounded-full blur-[100px] pointer-events-none" />
         <div className="absolute bottom-0 left-1/3 w-80 h-80 bg-indigo-500/10 rounded-full blur-[120px] pointer-events-none" />

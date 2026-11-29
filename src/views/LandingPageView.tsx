@@ -241,28 +241,28 @@ export const LandingPageView: React.FC = () => {
       {/* 3. AUTHENTIC CODÉDEX 16-BIT PIXEL ART ADVENTURE HERO                      */}
       {/* ========================================================================= */}
       <section className="relative overflow-hidden w-full min-h-[580px] sm:min-h-[640px] flex flex-col justify-between items-center text-center pt-10 pb-8 sm:pb-12">
-        {/* Real 16-Bit Pixel Art Landscape Backdrop */}
+        {/* Real 16-Bit Pixel Art Tech City & Campus Backdrop */}
         <div
           className="absolute inset-0 bg-cover bg-center pointer-events-none"
           style={{
-            backgroundImage: "url('/codedex_landscape.jpg')",
+            backgroundImage: "url('/tech_campus_pixel.jpg')",
             imageRendering: 'pixelated'
           }}
         />
 
-        {/* Subtle Sunny Vignette Overlay (preserves full pixel art vibrant colors) */}
-        <div className="absolute inset-0 bg-gradient-to-b from-[#060911]/30 via-transparent to-[#060911]/80 pointer-events-none" />
+        {/* Subtle Tech Glow Vignette Overlay */}
+        <div className="absolute inset-0 bg-gradient-to-b from-[#060911]/30 via-transparent to-[#060911]/85 pointer-events-none" />
 
-        {/* Hero Content (Floating over Pixel Sky and Mountains) */}
+        {/* Hero Content (Floating over Pixel Tech Skyline & Campus) */}
         <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 space-y-4 pt-4 sm:pt-8">
           {/* Small Pixel Tracking Header: START YOUR */}
           <div className="inline-block">
-            <span className="font-arcade-sub text-xs sm:text-sm font-black text-slate-900 tracking-[0.25em] bg-white/70 backdrop-blur-xs px-4 py-1 rounded-full border border-slate-700/40 shadow-sm uppercase">
+            <span className="font-arcade-sub text-xs sm:text-sm font-black text-slate-900 tracking-[0.25em] bg-white/75 backdrop-blur-xs px-4 py-1 rounded-full border border-slate-700/40 shadow-sm uppercase">
               ✦ START YOUR ✦
             </span>
           </div>
 
-          {/* Massive 3D Block Isometric Arcade Headline: Coding Adventure */}
+          {/* Massive 3D Block Isometric Arcade Headline: Career Adventure */}
           <div className="space-y-1">
             <h1 className="font-arcade-3d text-5xl sm:text-7xl md:text-8xl font-black tracking-wide leading-[1.05] select-none">
               Career Adventure
@@ -270,7 +270,7 @@ export const LandingPageView: React.FC = () => {
           </div>
 
           {/* Subtitle with Pixel Sparkles */}
-          <p className="font-pixel text-sm sm:text-base md:text-lg text-slate-900 font-bold max-w-2xl mx-auto drop-shadow-[0_1px_2px_rgba(255,255,255,0.9)] bg-white/60 backdrop-blur-xs py-1 px-4 rounded-xl">
+          <p className="font-pixel text-sm sm:text-base md:text-lg text-slate-900 font-bold max-w-2xl mx-auto drop-shadow-[0_1px_2px_rgba(255,255,255,0.9)] bg-white/70 backdrop-blur-xs py-1.5 px-5 rounded-xl">
             The most fun, gamified way to build verified engineering proof of work. ✧*
           </p>
 
@@ -283,22 +283,22 @@ export const LandingPageView: React.FC = () => {
               <span>Get started</span>
               <ArrowRight className="w-5 h-5 text-[#1e1b4b] group-hover:translate-x-1 transition-transform" />
             </button>
-            <span className="font-pixel text-xs text-slate-900 font-bold bg-white/80 px-2 py-0.5 rounded shadow-sm">
+            <span className="font-pixel text-xs text-slate-900 font-bold bg-white/85 px-2.5 py-0.5 rounded shadow-sm">
               (Takes ~3 minutes • 1-on-1 AI Interview with Astra)
             </span>
           </div>
         </div>
 
-        {/* Foreground Meadow: Astra CRT Mascot Sitting on Grass with Flower */}
+        {/* Foreground Campus Plaza: Astra CRT Mascot */}
         <div className="relative z-10 w-full max-w-5xl mx-auto px-4 mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
-          <div className="bg-[#0b1322]/85 backdrop-blur-md p-4 sm:p-5 rounded-2xl border-2 border-yellow-400/50 shadow-2xl flex items-center gap-4">
+          <div className="bg-[#0b1322]/90 backdrop-blur-md p-4 sm:p-5 rounded-2xl border-2 border-yellow-400/50 shadow-2xl flex items-center gap-4">
             <AstraMascot mood="encouraging" size="md" />
             <div className="text-left space-y-1">
               <span className="font-pixel text-xs text-yellow-400 font-bold uppercase tracking-wider">
-                ASTRA COMPANION • LVL 1 GUIDE
+                ASTRA COMPANION • CAREER CAMPUS GUIDE
               </span>
               <p className="text-xs text-slate-200 font-sans max-w-md">
-                "Welcome adventurer! I'll guide you through algorithmic dungeons, operating system simulators, and viva defenses!"
+                "Welcome to the Tech Career Hub! Level up from classroom theory to verified production engineering through hands-on quests and viva defenses!"
               </p>
             </div>
           </div>
