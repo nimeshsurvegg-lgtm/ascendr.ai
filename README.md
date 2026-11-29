@@ -3,12 +3,6 @@
 
 ---
 
-### 🚀 Live Demo
-[https://ascendr-ai.onrender.com/](https://ascendr-ai.onrender.com/)
-
-### 🎬 Project Demo
-[https://drive.google.com/file/d/1ZAfp9qWsiPa-zjgPq0JjP1PQ01R03rfb/view?usp=drive_link](https://drive.google.com/file/d/1ZAfp9qWsiPa-zjgPq0JjP1PQ01R03rfb/view?usp=drive_link)
-
 <p align="center">
   <a href="https://ascendr-ai.onrender.com/">
     <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-Launch_Ascendr.ai-10b981?style=for-the-badge" alt="Live Demo"/>
@@ -21,24 +15,13 @@
 <p align="center">
   <strong>🌐 Live Deployment:</strong> <a href="https://ascendr-ai.onrender.com/">https://ascendr-ai.onrender.com/</a>
   &nbsp;|&nbsp;
-  <strong>🎬 Video Walkthrough:</strong> <a href="https://drive.google.com/file/d/1ZAfp9qWsiPa-zjgPq0JjP1PQ01R03rfb/view?usp=drive_link">Google Drive Demo</a>
+  <strong>🎬 Demo :</strong> <a href="https://drive.google.com/file/d/1ZAfp9qWsiPa-zjgPq0JjP1PQ01R03rfb/view?usp=drive_link">Google Drive Demo</a>
   &nbsp;|&nbsp;
   <strong>📦 GitHub Repository:</strong> <a href="https://github.com/nimeshsurvegg-lgtm/ascendr.ai">ascendr.ai</a>
 </p>
 
 ---
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-amber.svg)](LICENSE)
-[![React 19](https://img.shields.io/badge/React-19.3-06b6d4.svg?logo=react)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178c6.svg?logo=typescript)](https://www.typescriptlang.org/)
-[![Vite 8](https://img.shields.io/badge/Vite-8.x-646cff.svg?logo=vite)](https://vitejs.dev/)
-[![Tailwind CSS v4](https://img.shields.io/badge/TailwindCSS-v4-38bdf8.svg?logo=tailwindcss)](https://tailwindcss.com/)
-[![Google Gemini API](https://img.shields.io/badge/Google%20Gemini-2.0%20Flash-4285f4.svg?logo=google)](https://aistudio.google.com/)
-[![Tavily Web Research](https://img.shields.io/badge/Tavily-Live%20Citations-10b981.svg)](https://tavily.com/)
-[![Render](https://img.shields.io/badge/Deployment-Render-46e3b7.svg?logo=render)](https://ascendr-ai.onrender.com/)
-[![Budget](https://img.shields.io/badge/API%20Budget-%E2%82%B90%20(Zero%20Cost)-emerald.svg)](#-the-real-ai-career-intelligence-agent)
-
----
 
 ## 📖 Table of Contents
 1. [🚀 Live Demo & Project Video](#-live-demo)
